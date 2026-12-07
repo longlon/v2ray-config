@@ -8,6 +8,33 @@
 
 
 
+
+
+
+<div id="js-flash-container" class="flash-container" data-turbo-replace>
+
+
+
+
+
+<template class="js-flash-template">
+
+<div class="flash flash-full   {{ className }}">
+<button autofocus class="flash-close js-flash-close" type="button" aria-label="Dismiss this message">
+<svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x">
+<div aria-atomic="true" role="alert" class="js-flash-alert">
+
+<div>{{ message }}</div>
+
+
+
+
+
+
+
+
+
+
 class="application-main d-flex flex-auto flex-column"
 
 data-discussion-hovercards-enabled
