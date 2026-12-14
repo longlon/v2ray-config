@@ -4,49 +4,6 @@
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
 
-<div class="flash flash-full {{ className }}">
-<button autofocus class="flash-close js-flash-close" type="button" aria-label="Dismiss this message">
-<svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x">
-<div aria-atomic="true" role="alert" class="js-flash-alert">
-
-<div>{{ message }}</div>
-
-
-
-
-
-
-
-
-
-class="application-main d-flex flex-auto flex-column"
-
-data-discussion-hovercards-enabled
-data-issue-and-pr-hovercards-enabled
-<main class="font-mktg " >
-
-
-
-<div class="position-relative" style="z-index: 0; --not-found-height: clamp(clamp(240px, calc(100vw - 280px), 370px), min(56.3vw, calc(100dvh - 390px)), 529px)">
-<div class="position-absolute overflow-hidden width-full top-0 left-0" style="height: var(--not-found-height)" data-hpc>
-<img data-static-error-asset="404-background" alt="" class="position-absolute" height="415" width="940" style="inset: 0; z-index: 1; width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: center 48%;"
-class="position-relative width-full mx-auto overflow-hidden"
-<img data-static-error-asset="404-illustration"
-class="d-block width-full"
-
-<div class="container-lg tmp-mt-5 tmp-px-3 tmp-pb-5">
-<label for="not-found-search" class="d-block text-normal color-fg-muted mb-1 f4">Find code, projects, and people on GitHub:</label>
-<div class="d-flex flex-items-center">
-<input type="text" name="q" id="not-found-search" class="flex-auto input-lg form-control mr-2">
-<button type="submit" data-view-component="true" class="btn">    Search
-<div class="tmp-mt-5 color-fg-muted text-center">
-<a href="https://support.github.com?tags=dotcom-404" class="Link--secondary">Contact Support</a> &mdash;
-<a href="https://githubstatus.com" class="Link--secondary">GitHub Status</a> &mdash;
-<a href="https://x.com/githubstatus" class="Link--secondary">@githubstatus</a>
-
-
-
-
 <link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/primer-react-2331338fb038c4aa.js" fetchpriority="low" />
 <link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/28372-3cae11b574c65d75.js" fetchpriority="low" />
 <link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/66821-8c23a7be639ecb46.js" fetchpriority="low" />
